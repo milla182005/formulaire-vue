@@ -6,7 +6,7 @@
 
       <!-- NOM -->
       <div class="field">
-        <label for="name">Nom</label>
+        <label for="name">Nom <span class="required">*</span></label>
         <input
           id="name"
           type="text"
@@ -18,7 +18,7 @@
 
       <!-- EMAIL -->
       <div class="field">
-        <label for="email">Email</label>
+        <label for="email">Email <span class="required">*</span></label>
         <input
           id="email"
           type="email"
@@ -30,7 +30,7 @@
 
       <!-- SUJET -->
       <div class="field">
-        <label for="subject">Sujet</label>
+        <label for="subject">Sujet <span class="required">*</span></label>
         <select id="subject" v-model="form.subject">
           <option value="">-- Sélectionner un sujet --</option>
           <option>Bug</option>
@@ -42,7 +42,7 @@
 
       <!-- MESSAGE -->
       <div class="field">
-        <label for="message">Message</label>
+        <label for="message">Message <span class="required">*</span></label>
         <textarea
           id="message"
           rows="6"
@@ -176,7 +176,7 @@ const submitForm = async () => {
   display: flex;
   justify-content: center;
   align-items: center;
-  background: linear-gradient(135deg, #f4f6fb 0%, #e0e7ff 100%);
+  background: linear-gradient(135deg, #e0f7fa 0%, #e1bee7 100%);
   padding: 20px;
 }
 
@@ -184,22 +184,22 @@ const submitForm = async () => {
   width: 100%;
   max-width: 500px;
   background: white;
-  padding: 36px;
+  padding: 40px;
   border-radius: 20px;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
   font-family: 'Segoe UI', sans-serif;
   transition: all 0.3s ease;
 }
 
 h1 {
   margin-bottom: 8px;
-  color: #1e293b;
+  color: #2c3e50;
   font-size: 28px;
   text-align: center;
 }
 
 .subtitle {
-  color: #475569;
+  color: #4b5563;
   margin-bottom: 30px;
   text-align: center;
 }
@@ -213,7 +213,12 @@ h1 {
 label {
   font-weight: 600;
   margin-bottom: 6px;
-  color: #1e293b;
+  color: #2c3e50;
+}
+
+.required {
+  color: #dc2626;
+  margin-left: 2px;
 }
 
 input,
@@ -221,7 +226,7 @@ select,
 textarea {
   padding: 12px;
   border-radius: 10px;
-  border: 1px solid #cbd5e1;
+  border: 1px solid #b0bec5;
   font-size: 14px;
   transition: all 0.2s ease;
 }
@@ -230,12 +235,12 @@ input:focus,
 select:focus,
 textarea:focus {
   outline: none;
-  border-color: #6366f1;
-  box-shadow: 0 0 0 3px rgba(99,102,241,0.2);
+  border-color: #8e24aa;
+  box-shadow: 0 0 0 3px rgba(142,36,170,0.15);
 }
 
 .error {
-  color: #dc2626;
+  color: #d32f2f;
   font-size: 13px;
   margin-top: 4px;
 }
@@ -244,7 +249,7 @@ button {
   width: 100%;
   margin-top: 12px;
   padding: 14px;
-  background: #6366f1;
+  background: #8e24aa;
   color: white;
   border: none;
   border-radius: 50px;
@@ -255,7 +260,7 @@ button {
 }
 
 button:hover:not(:disabled) {
-  background: #4f46e5;
+  background: #6a1b9a;
 }
 
 button:disabled {
@@ -265,7 +270,7 @@ button:disabled {
 
 .success {
   margin-top: 18px;
-  color: #15803d;
+  color: #2e7d32;
   font-weight: 600;
   text-align: center;
   font-size: 15px;
